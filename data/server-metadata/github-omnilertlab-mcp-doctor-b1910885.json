@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-omnilertlab-mcp-doctor-b1910885",
+  "source": {
+    "issue": 11038,
+    "projectUrl": "https://github.com/omnilertlab/mcp-doctor"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf (scans their MCP configs)"
+  ],
+  "license": "MIT"
+}
